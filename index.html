@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Domino Topple</title>
+<style>
+  body { margin: 0; overflow: hidden; background: #d9d5ce; font: 14px system-ui, sans-serif; color: #2b2622; }
+  canvas { display: block; touch-action: none; }
+  #bar { position: fixed; left: 16px; right: 16px; bottom: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  #go { font: inherit; font-weight: 600; min-width: 96px; padding: 8px 18px; border: 0; border-radius: 5px; background: #2b2622; color: #fff; cursor: pointer; }
+  label { padding: 8px 12px; border-radius: 5px; background: #fffc; cursor: pointer; }
+  #shots { display: flex; border-radius: 5px; overflow: hidden; background: #fffc; }
+  #shots button { font: inherit; padding: 8px 14px; border: 0; background: none; color: inherit; cursor: pointer; }
+  #shots button[aria-pressed=true] { background: #2b2622; color: #fff; }
+  button:focus-visible, input:focus-visible { outline: 2px solid #129fce; outline-offset: -2px; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="bar"><button id="go">Topple</button><label><input type="checkbox" id="slow" checked> Slow motion</label><label><input type="checkbox" id="sound" checked> Sound</label>
+<div id="shots" role="group" aria-label="Camera"><button data-mode="auto">Auto</button><button data-mode="overview">Overview</button><button data-mode="chase">Chase</button><button data-mode="free">Free</button></div></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
