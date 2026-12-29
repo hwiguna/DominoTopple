@@ -24,3 +24,7 @@ three.js loads from a CDN, so you need to be online.
 ## Credits
 
 Inspired by the wonderful domino art of [Hevesh5](https://www.youtube.com/@Hevesh5).
+
+## License
+
+MIT (see [LICENSE](LICENSE)).
